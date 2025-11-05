@@ -1,0 +1,5 @@
+{
+  "name": "Team Task Delegator AI",
+  "description": "An intelligent application to delegate tasks to your team. It automatically drafts notification emails and WhatsApp messages for the assignee using the Gemini API, ensuring clear and immediate communication.",
+  "requestFramePermissions": []
+}
